@@ -194,7 +194,7 @@
       "enabled": true,
       "dependsOn": [],
       "acceptanceCriteria": [{ "type": "file", "file": "CLAUDE.md", "exists": true }],
-      "passes": false
+      "passes": true
     }
   ]
 }
