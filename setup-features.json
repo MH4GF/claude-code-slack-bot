@@ -170,7 +170,7 @@
           "expectSuccess": true
         }
       ],
-      "passes": false
+      "passes": true
     },
     {
       "id": "deps-latest",
