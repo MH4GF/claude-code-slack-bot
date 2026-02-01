@@ -183,7 +183,7 @@
       "acceptanceCriteria": [
         { "type": "command", "command": "bun outdated", "expectSuccess": true }
       ],
-      "passes": false
+      "passes": true
     },
     {
       "id": "claude-code-init",
