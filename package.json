@@ -5,9 +5,12 @@
   "type": "module",
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "all": "bun run typecheck"
+    "format:check": "biome check .",
+    "format:fix": "biome check . --write",
+    "all": "bun run typecheck && bun run format:check"
   },
   "devDependencies": {
+    "@biomejs/biome": "^2.3.13",
     "@mh4gf/configs": "^0.5.0",
     "typescript": "^5.9.3"
   }
