@@ -11,14 +11,18 @@
     "lint:fix": "eslint . --fix",
     "knip:check": "knip",
     "knip:fix": "knip --fix",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
     "all": "bun run typecheck && bun run format:check && bun run lint:check && bun run knip:check"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.3.13",
     "@mh4gf/configs": "^0.5.0",
     "@mh4gf/eslint-config": "^0.6.12",
+    "@vitest/coverage-v8": "^4.0.18",
     "eslint": "^9.39.2",
     "knip": "^5.82.1",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
   }
 }
