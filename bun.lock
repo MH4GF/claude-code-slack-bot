@@ -1,0 +1,20 @@
+{
+  "lockfileVersion": 1,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "claude-code-slack-bot",
+      "devDependencies": {
+        "@mh4gf/configs": "^0.5.0",
+        "typescript": "^5.9.3",
+      },
+    },
+  },
+  "packages": {
+    "@mh4gf/configs": ["@mh4gf/configs@0.5.0", "", { "peerDependencies": { "@tsconfig/strictest": "^2" } }, "sha512-TgNM6rhCie66ApVyeM+at8UKGW/409Lif8+aZs2i3R4GmkmdDWsxmq+kPpwHL1rgS36hqF/EpYCfUDe64hz50Q=="],
+
+    "@tsconfig/strictest": ["@tsconfig/strictest@2.0.8", "", {}, "sha512-XnQ7vNz5HRN0r88GYf1J9JJjqtZPiHt2woGJOo2dYqyHGGcd6OLGqSlBB6p1j9mpzja6Oe5BoPqWmeDx6X9rLw=="],
+
+    "typescript": ["typescript@5.9.3", "", { "bin": { "tsc": "bin/tsc", "tsserver": "bin/tsserver" } }, "sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw=="],
+  }
+}
