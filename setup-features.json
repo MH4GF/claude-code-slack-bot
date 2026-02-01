@@ -26,7 +26,7 @@
         { "type": "file", "file": ".node-version", "exists": true },
         { "type": "command", "command": "node --version", "expectSuccess": true }
       ],
-      "passes": false
+      "passes": true
     },
     {
       "id": "typescript",
